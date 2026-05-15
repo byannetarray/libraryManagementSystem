@@ -18,4 +18,7 @@ public class Books {
 
     @Column(length = 255, nullable = false, name = "description")
     private String description;
+
+    @Column(nullable = false, name = "status")
+    private String status = "AVAILABLE"; // AVAILABLE, BORROWED
 }

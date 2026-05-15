@@ -18,6 +18,7 @@ public class BookService {
         book.setBookName(bookDto.getBookName());
         book.setAuthor(bookDto.getAuthor());
         book.setDescription(bookDto.getDescription());
+        book.setStatus("AVAILABLE");
 
         bookRepository.save(book);
         return "Saved Successfully";
@@ -31,7 +32,7 @@ public class BookService {
         return false;
     }
 
-    public List getAllBooks() {
+    public List<Books> getAllBooks() {
         return bookRepository.findAll();
     }
 
